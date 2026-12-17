@@ -148,3 +148,5 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 .4rem; }
 .t-titanslasher .shots.portrait img { aspect-ratio: 1 / 2; }
 .t-streetbrawlers  { --bg:#07090b; --surface:#15191d; --fg:#f6f0e2; --muted:#aaa493; --accent:#ffd34a; --accent-ink:#171002; --line:#33262a; }
 .t-streetbrawlers .shots.landscape img { aspect-ratio: 2 / 1; }
+.t-spaceace2       { --bg:#041421; --surface:#0b1e2e; --fg:#e8f7ff; --muted:#93acbb; --accent:#ff6a48; --accent-ink:#2a0a04; --line:#1c3346; }
+.t-spaceace2 .shots.portrait img { aspect-ratio: 1 / 2; }
